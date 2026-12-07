@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.9](https://github.com/RockefellerArchiveCenter/cartographer_backend/compare/v1.0.8...v1.0.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([424abeb](https://github.com/RockefellerArchiveCenter/cartographer_backend/commit/424abeb2991c27603b97adea384d255e7e7fe5cf))
+* **deps:** Scheduled dependency updates ([424abeb](https://github.com/RockefellerArchiveCenter/cartographer_backend/commit/424abeb2991c27603b97adea384d255e7e7fe5cf))
+* **deps:** Scheduled dependency updates ([8f35550](https://github.com/RockefellerArchiveCenter/cartographer_backend/commit/8f35550d68655db491bf7cda3b52bc4539dcde17))
+* **deps:** Scheduled dependency updates ([8f35550](https://github.com/RockefellerArchiveCenter/cartographer_backend/commit/8f35550d68655db491bf7cda3b52bc4539dcde17))
+* **deps:** Scheduled dependency updates ([cbbfc44](https://github.com/RockefellerArchiveCenter/cartographer_backend/commit/cbbfc44b25b37b3958170e6d0d9fe38f1660a84d))
+* revert pre-commit changes ([be778f0](https://github.com/RockefellerArchiveCenter/cartographer_backend/commit/be778f0147dbb9509a7ab06f469dfaa6d27fff52))
+
 ## [1.0.8](https://github.com/RockefellerArchiveCenter/cartographer_backend/compare/v1.0.7...v1.0.8) (2026-11-02)
 
 
