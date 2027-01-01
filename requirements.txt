@@ -4,7 +4,7 @@ asgiref==3.12.1
     # via
     #   django
     #   django-cors-headers
-attrs==26.1.0
+attrs==26.2.0
     # via archivessnake
 boltons==26.2.0
     # via archivessnake
@@ -22,17 +22,17 @@ django-cors-headers==4.9.0
     # via -r requirements.in
 django-js-asset==5.0.0
     # via django-mptt
-django-mptt==0.22.0
+django-mptt==0.25.0
     # via -r requirements.in
 djangorestframework==3.17.2
     # via -r requirements.in
-idna==3.20
+idna==3.22
     # via requests
 more-itertools==11.1.0
     # via archivessnake
 psycopg2==2.9.13
     # via -r requirements.in
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   archivessnake
     #   vcrpy
@@ -50,7 +50,7 @@ typing-extensions==4.16.0
     #   structlog
 uritemplate==4.2.0
     # via -r requirements.in
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 vcrpy==8.5.0
     # via -r requirements.in
